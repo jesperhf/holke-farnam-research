@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-01T02:21+00:00",
+ "generated": "2026-12-02T10:57+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
-  "position": 45.5,
+  "position": 43.5,
   "phase": "M",
   "counts": {
    "E": 1,
-   "M": 6,
-   "L": 4,
+   "M": 7,
+   "L": 3,
    "C": 0
   },
   "reporting": 11,
@@ -79,11 +79,11 @@
     "series": "DFEDTARU",
     "rule": "Higher than 3 months earlier: Late. Lower: Early. Unchanged: Mid.",
     "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-    "period": "November 2026",
+    "period": "December 2026",
     "value": 4.0,
     "display": "4.00%",
-    "context": "3 months earlier 3.75%",
-    "vote": "L"
+    "context": "3 months earlier 4.00%",
+    "vote": "M"
    },
    {
     "id": "curve",
@@ -116,7 +116,7 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "November 2026 average",
-    "value": 2.766111111111111,
+    "value": 2.7668421052631578,
     "display": "2.77%",
     "context": "nominal 10-year 4.97%",
     "vote": "L"
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-01"
+  "asOf": "2026-12-02"
  },
  "history": [
   {
