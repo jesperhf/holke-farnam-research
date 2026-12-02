@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:57+00:00",
+ "generated": "2026-12-02T21:22+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -127,10 +127,10 @@
     "series": "DCOILBRENTEU",
     "rule": "Up 40% or more: Late. Down 30% or more: Contraction. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-    "period": "November 2026 average",
-    "value": 48.96698996541418,
-    "display": "+49%",
-    "context": "monthly average $95",
+    "period": "December 2026 average",
+    "value": 57.13665745414676,
+    "display": "+57%",
+    "context": "monthly average $98",
     "vote": "L"
    },
    {
