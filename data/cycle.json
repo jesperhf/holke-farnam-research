@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:22+00:00",
+ "generated": "2026-12-03T15:06+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -91,10 +91,10 @@
     "series": "T10Y3M",
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
-    "period": "November 2026 average",
-    "value": 0.6731578947368421,
-    "display": "+67 bp",
-    "context": "prior month +90 bp",
+    "period": "December 2026 average",
+    "value": 0.74,
+    "display": "+74 bp",
+    "context": "prior month +67 bp",
     "vote": "M"
    },
    {
@@ -115,10 +115,10 @@
     "series": "DFII10",
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
-    "period": "November 2026 average",
-    "value": 2.7668421052631578,
-    "display": "2.77%",
-    "context": "nominal 10-year 4.97%",
+    "period": "December 2026 average",
+    "value": 2.88,
+    "display": "2.88%",
+    "context": "nominal 10-year 5.06%",
     "vote": "L"
    },
    {
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-02"
+  "asOf": "2026-12-03"
  },
  "history": [
   {
@@ -2363,6 +2363,11 @@
    "m": "2026-11",
    "pos": 45.6,
    "n": 7
+  },
+  {
+   "m": "2026-12",
+   "pos": 42.8,
+   "n": 6
   }
  ],
  "recessions": [
