@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-03T15:06+00:00",
+ "generated": "2026-12-04T20:55+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
-  "position": 43.5,
+  "position": 45.5,
   "phase": "M",
   "counts": {
    "E": 1,
-   "M": 7,
-   "L": 3,
+   "M": 6,
+   "L": 4,
    "C": 0
   },
   "reporting": 11,
@@ -19,10 +19,10 @@
     "series": "UNRATE",
     "rule": "Up 0.5 pt or more from its 12-month low: Contraction. Up 0.2 pt: Late. Falling from 5% or above: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/UNRATE",
-    "period": "October 2026",
-    "value": 4.1,
-    "display": "4.1%",
-    "context": "12-month low 4.1% \u00b7 Sahm rule 0.00",
+    "period": "November 2026",
+    "value": 4.0,
+    "display": "4.0%",
+    "context": "12-month low 4.0% \u00b7 Sahm rule -0.03",
     "vote": "M"
    },
    {
@@ -31,11 +31,11 @@
     "series": "PAYEMS",
     "rule": "Below 0: Contraction. Below +75k a month: Late. Below +250k: Mid. Otherwise Early.",
     "url": "https://fred.stlouisfed.org/series/PAYEMS",
-    "period": "October 2026",
-    "value": 137.0,
-    "display": "+137k",
-    "context": "latest month +165k",
-    "vote": "M"
+    "period": "November 2026",
+    "value": 47.0,
+    "display": "+47k",
+    "context": "latest month -6k",
+    "vote": "L"
    },
    {
     "id": "claims",
@@ -43,10 +43,10 @@
     "series": "ICSA",
     "rule": "30% or more above its 52-week low: Contraction. 15% above: Late. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/ICSA",
-    "period": "week of Nov 21, 2026",
-    "value": 196000.0,
-    "display": "196k",
-    "context": "0% above 52-week low of 195k",
+    "period": "week of Nov 28, 2026",
+    "value": 194000.0,
+    "display": "194k",
+    "context": "0% above 52-week low of 194k",
     "vote": "M"
    },
    {
@@ -92,7 +92,7 @@
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
     "period": "December 2026 average",
-    "value": 0.74,
+    "value": 0.7399999999999999,
     "display": "+74 bp",
     "context": "prior month +67 bp",
     "vote": "M"
@@ -116,8 +116,8 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "December 2026 average",
-    "value": 2.88,
-    "display": "2.88%",
+    "value": 2.895,
+    "display": "2.90%",
     "context": "nominal 10-year 5.06%",
     "vote": "L"
    },
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-03"
+  "asOf": "2026-12-04"
  },
  "history": [
   {
@@ -2351,7 +2351,7 @@
   },
   {
    "m": "2026-09",
-   "pos": 48.0,
+   "pos": 50.0,
    "n": 11
   },
   {
@@ -2361,8 +2361,8 @@
   },
   {
    "m": "2026-11",
-   "pos": 45.6,
-   "n": 7
+   "pos": 46.8,
+   "n": 9
   },
   {
    "m": "2026-12",
