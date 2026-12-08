@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:10+00:00",
+ "generated": "2026-12-08T23:36+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -92,8 +92,8 @@
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
     "period": "December 2026 average",
-    "value": 0.7060000000000001,
-    "display": "+71 bp",
+    "value": 0.695,
+    "display": "+70 bp",
     "context": "prior month +67 bp",
     "vote": "M"
    },
@@ -116,7 +116,7 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "December 2026 average",
-    "value": 2.91,
+    "value": 2.906,
     "display": "2.91%",
     "context": "nominal 10-year 5.05%",
     "vote": "L"
