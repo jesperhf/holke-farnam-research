@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:12+00:00",
+ "generated": "2026-12-11T05:58+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -43,10 +43,10 @@
     "series": "ICSA",
     "rule": "30% or more above its 52-week low: Contraction. 15% above: Late. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/ICSA",
-    "period": "week of Nov 28, 2026",
-    "value": 194000.0,
-    "display": "194k",
-    "context": "0% above 52-week low of 194k",
+    "period": "week of Dec 5, 2026",
+    "value": 191750.0,
+    "display": "192k",
+    "context": "0% above 52-week low of 192k",
     "vote": "M"
    },
    {
@@ -67,10 +67,10 @@
     "series": "CPIAUCSL",
     "rule": "3% or above and higher than 3 months earlier: Late. 2.5% or below and falling: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-    "period": "September 2026",
-    "value": 3.7172508442689933,
+    "period": "November 2026",
+    "value": 3.7325072370586687,
     "display": "3.7%",
-    "context": "3 months earlier 3.5% \u00b7 core 2.6%",
+    "context": "3 months earlier 3.4% \u00b7 core 2.9%",
     "vote": "L"
    },
    {
@@ -92,8 +92,8 @@
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
     "period": "December 2026 average",
-    "value": 0.6728571428571428,
-    "display": "+67 bp",
+    "value": 0.66,
+    "display": "+66 bp",
     "context": "prior month +67 bp",
     "vote": "M"
    },
@@ -116,9 +116,9 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "December 2026 average",
-    "value": 2.901666666666667,
-    "display": "2.90%",
-    "context": "nominal 10-year 5.04%",
+    "value": 2.8885714285714283,
+    "display": "2.89%",
+    "context": "nominal 10-year 5.02%",
     "vote": "L"
    },
    {
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-10"
+  "asOf": "2026-12-11"
  },
  "history": [
   {
@@ -2361,13 +2361,13 @@
   },
   {
    "m": "2026-11",
-   "pos": 46.8,
-   "n": 9
+   "pos": 48.3,
+   "n": 10
   },
   {
    "m": "2026-12",
-   "pos": 42.8,
-   "n": 6
+   "pos": 42.4,
+   "n": 7
   }
  ],
  "recessions": [
