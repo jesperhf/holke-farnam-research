@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:11+00:00",
+ "generated": "2026-12-17T17:58+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -43,10 +43,10 @@
     "series": "ICSA",
     "rule": "30% or more above its 52-week low: Contraction. 15% above: Late. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/ICSA",
-    "period": "week of Dec 5, 2026",
-    "value": 191750.0,
-    "display": "192k",
-    "context": "0% above 52-week low of 192k",
+    "period": "week of Dec 12, 2026",
+    "value": 187000.0,
+    "display": "187k",
+    "context": "0% above 52-week low of 187k",
     "vote": "M"
    },
    {
@@ -92,8 +92,8 @@
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
     "period": "December 2026 average",
-    "value": 0.61,
-    "display": "+61 bp",
+    "value": 0.6016666666666667,
+    "display": "+60 bp",
     "context": "prior month +67 bp",
     "vote": "M"
    },
@@ -116,9 +116,9 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "December 2026 average",
-    "value": 2.859,
-    "display": "2.86%",
-    "context": "nominal 10-year 4.98%",
+    "value": 2.850909090909091,
+    "display": "2.85%",
+    "context": "nominal 10-year 4.97%",
     "vote": "L"
    },
    {
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-16"
+  "asOf": "2026-12-17"
  },
  "history": [
   {
