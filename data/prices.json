@@ -1,34 +1,34 @@
 {
- "generated": "2026-12-18T17:46+00:00",
+ "generated": "2026-12-19T17:10+00:00",
  "prices": {
   "tsm": {
-   "price": 356.315,
+   "price": 355.06,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "nvt": {
-   "price": 123.14,
+   "price": 120.67,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "fn": {
-   "price": 393.93,
+   "price": 387.4,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "asml": {
-   "price": 1422.45,
+   "price": 1434.43,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "vrt": {
-   "price": 191.66,
+   "price": 191.81,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "skh": {
@@ -38,27 +38,27 @@
    "source": "Yahoo Finance"
   },
   "mu": {
-   "price": 796.249,
+   "price": 806.37,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "stx": {
-   "price": 606.59,
+   "price": 613.57,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "wdc": {
-   "price": 360.705,
+   "price": 365.1,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "amat": {
-   "price": 322.9,
+   "price": 328.26,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "enr": {
@@ -68,195 +68,195 @@
    "source": "Yahoo Finance"
   },
   "cohr": {
-   "price": 294.08,
+   "price": 293.34,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "cls-2026-10": {
-   "price": 244.24,
+   "price": 243.8,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "abt": {
-   "price": 105.08,
+   "price": 104.93,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:04+00:00",
    "source": "Yahoo Finance"
   },
   "mdt": {
-   "price": 93.155,
+   "price": 93.21,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "bdx": {
-   "price": 208.41,
+   "price": 207.93,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:44+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "mrk": {
-   "price": 137.055,
+   "price": 136.02,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:04+00:00",
    "source": "Yahoo Finance"
   },
   "uber": {
-   "price": 59.76,
+   "price": 59.83,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "nflx": {
-   "price": 61.66,
+   "price": 61.53,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "lng-2026-10": {
-   "price": 311.2,
+   "price": 306.63,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "cls-2026-11": {
-   "price": 244.24,
+   "price": 243.8,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "nvda-2026-11": {
-   "price": 139.24,
+   "price": 141.22,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "nvda-2026-11-12": {
-   "price": 139.24,
+   "price": 141.22,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:MO": {
-   "price": 76.47,
+   "price": 76.39,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:03+00:00",
    "source": "Yahoo Finance"
   },
   "pos:KO": {
-   "price": 93.63,
+   "price": 93.38,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:GOOG": {
-   "price": 278.055,
+   "price": 278.61,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:JCPI": {
-   "price": 46.03,
+   "price": 46.02,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:18+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:UNH": {
-   "price": 349.26,
+   "price": 347.28,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:LNG": {
-   "price": 311.2,
+   "price": 306.63,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:NOW": {
-   "price": 78.62,
+   "price": 79.49,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:EPD": {
-   "price": 36.81,
+   "price": 36.99,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:45+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:HYBL": {
-   "price": 27.08,
+   "price": 27.07,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:NVDA": {
-   "price": 139.23,
+   "price": 141.22,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:VGK": {
-   "price": 82.77,
+   "price": 82.62,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:BAC": {
-   "price": 46.74,
+   "price": 46.56,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:JPM": {
-   "price": 305.8,
+   "price": 304.23,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:XBI": {
-   "price": 159.29,
+   "price": 158.43,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:FSLR": {
-   "price": 148.71,
+   "price": 149.51,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:TMC": {
-   "price": 1.98,
+   "price": 2.18,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:MDT": {
-   "price": 93.155,
+   "price": 93.21,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:UBER": {
-   "price": 59.76,
+   "price": 59.83,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   },
   "pos:ABT": {
-   "price": 105.08,
+   "price": 104.93,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:04+00:00",
    "source": "Yahoo Finance"
   },
   "pos:SPCX": {
-   "price": 151.065,
+   "price": 154.0,
    "date": "2026-12-18",
-   "time": "2026-12-18T17:46+00:00",
+   "time": "2026-12-18T21:00+00:00",
    "source": "Yahoo Finance"
   }
  },
