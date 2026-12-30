@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:03+00:00",
+ "generated": "2026-12-30T19:38+00:00",
  "seed": false,
  "source": "Federal Reserve Bank of St. Louis (FRED)",
  "latest": {
@@ -92,7 +92,7 @@
     "rule": "Inverted: Late. Positive but inverted at some point in the past 6 months: Contraction. Above +150 bp: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/T10Y3M",
     "period": "December 2026 average",
-    "value": 0.5894736842105263,
+    "value": 0.5900000000000001,
     "display": "+59 bp",
     "context": "prior month +67 bp",
     "vote": "M"
@@ -116,7 +116,7 @@
     "rule": "2.5% or above: Late. 0.5% or below: Early. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DFII10",
     "period": "December 2026 average",
-    "value": 2.8516666666666666,
+    "value": 2.8526315789473684,
     "display": "2.85%",
     "context": "nominal 10-year 4.98%",
     "vote": "L"
@@ -128,9 +128,9 @@
     "rule": "Up 40% or more: Late. Down 30% or more: Contraction. Otherwise Mid.",
     "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
     "period": "December 2026 average",
-    "value": 48.39385235604485,
+    "value": 47.55187001330788,
     "display": "+48%",
-    "context": "monthly average $93",
+    "context": "monthly average $92",
     "vote": "L"
    },
    {
@@ -146,7 +146,7 @@
     "vote": "M"
    }
   ],
-  "asOf": "2026-12-29"
+  "asOf": "2026-12-30"
  },
  "history": [
   {
